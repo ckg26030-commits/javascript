@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            border: solid 1px gray;
+            padding: 5px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>ここから、文字を１０個出します。</h1>
+    <div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+    </div>
+
+    <hr>
+    <div>
+        <script>
+            for (var kaunto = 0; kaunto < 20; kaunto++) {
+                if (kaunto >= 10) {
+                    break;
+                }
+                document.write("<div>");
+                document.write(kaunto + 1);
+                document.write("</div>");
+            }
+
+        </script>
+    </div>
+    <hr>
+    <div>
+        <script>
+            for (var kaunto = 0; kaunto < 10; kaunto++) {
+                document.write("<div>");
+                document.write(kaunto + 1);
+                document.write("</div>");
+            }
+
+        </script>
+    </div>
+    <hr>
+    <div>
+        <script>
+            for (var kaunto = 0; kaunto < 10; kaunto++) {
+                if (kaunto < 5) {
+                    continue;
+                }
+                document.write("<div>");
+                document.write(kaunto + 1);
+                document.write("</div>");
+            }
+
+        </script>
+    </div>
+    <hr>
+    <div>
+        <script>
+            var mylist = ['kondou', 'senjyu','akiyama','otake']
+            for (const name of mylist) {
+                document.write("<div>" + name + "</div>");
+            }
+
+
+        </script>
+    </div>
+    <hr>
+    <div id="parent">
+
+    </div>
+    <script>
+        //#parentの要素の下に、div要素を追加する
+        //１．追加要素のdivを作る
+        var item = document.createElement('div');
+
+        //２．追加要素の中の値を追加する
+        item.textContent="yurina kondou.";
+
+        //３．親要素の中を取り出す
+        var parent= document.getElementById("parent");
+
+        //４．親要素の子供として追加する
+        parent.appendChild(item);
+    </script>
+</body>
+
+</html>
